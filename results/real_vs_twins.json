@@ -1,0 +1,90 @@
+{
+  "stats": {
+    "cora_real": {
+      "edges": 5278,
+      "avg_degree": 3.8980797636632203,
+      "max_degree": 168,
+      "edge_homophily": 0.8099658961727927,
+      "tail_exponent": 2.643580629865074,
+      "share_degree_le_2": 0.39438700147710487
+    },
+    "twin_sbm": {
+      "edges": 5422,
+      "avg_degree": 4.004431314623338,
+      "max_degree": 17,
+      "edge_homophily": 0.816488380671339,
+      "tail_exponent": 3.158974094840955,
+      "share_degree_le_2": 0.3005908419497784
+    },
+    "twin_pref_attachment": {
+      "edges": 5413,
+      "avg_degree": 3.997784342688331,
+      "max_degree": 110,
+      "edge_homophily": 0.8145205985590246,
+      "tail_exponent": 2.5894782426994336,
+      "share_degree_le_2": 0.49261447562776955
+    }
+  },
+  "accuracy": {
+    "cora_real|gcn": {
+      "acc": 0.8519,
+      "acc_deg_le_2": 0.8275,
+      "acc_deg_ge_6": 0.8451
+    },
+    "cora_real|gin": {
+      "acc": 0.7902,
+      "acc_deg_le_2": 0.7389,
+      "acc_deg_ge_6": 0.823
+    },
+    "cora_real|mlp": {
+      "acc": 0.6868,
+      "acc_deg_le_2": 0.683,
+      "acc_deg_ge_6": 0.6953
+    },
+    "cora_real|sage": {
+      "acc": 0.8453,
+      "acc_deg_le_2": 0.8165,
+      "acc_deg_ge_6": 0.8552
+    },
+    "twin_pref_attachment|gcn": {
+      "acc": 0.9047,
+      "acc_deg_le_2": 0.8622,
+      "acc_deg_ge_6": 0.9841
+    },
+    "twin_pref_attachment|gin": {
+      "acc": 0.8384,
+      "acc_deg_le_2": 0.7929,
+      "acc_deg_ge_6": 0.9468
+    },
+    "twin_pref_attachment|mlp": {
+      "acc": 0.6868,
+      "acc_deg_le_2": 0.6739,
+      "acc_deg_ge_6": 0.6733
+    },
+    "twin_pref_attachment|sage": {
+      "acc": 0.9142,
+      "acc_deg_le_2": 0.8794,
+      "acc_deg_ge_6": 0.9791
+    },
+    "twin_sbm|gcn": {
+      "acc": 0.8828,
+      "acc_deg_le_2": 0.7465,
+      "acc_deg_ge_6": 0.9922
+    },
+    "twin_sbm|gin": {
+      "acc": 0.7791,
+      "acc_deg_le_2": 0.6159,
+      "acc_deg_ge_6": 0.9372
+    },
+    "twin_sbm|mlp": {
+      "acc": 0.6868,
+      "acc_deg_le_2": 0.6067,
+      "acc_deg_ge_6": 0.7911
+    },
+    "twin_sbm|sage": {
+      "acc": 0.8774,
+      "acc_deg_le_2": 0.747,
+      "acc_deg_ge_6": 0.9843
+    }
+  }
+}

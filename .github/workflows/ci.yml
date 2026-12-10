@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install numpy scipy pandas matplotlib pytest
+      - run: pytest -q
+      - run: python run_all.py --quick
+      - run: python get_cora.py && python run_real.py --quick
