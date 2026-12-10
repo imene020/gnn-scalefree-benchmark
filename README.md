@@ -19,7 +19,7 @@ This repository compares four GNN aggregation rules on four random-graph familie
 
 **Task:** node classification with contextual-SBM-style features (class mean + Gaussian noise, low signal-to-noise), so the graph has to help. n = 2,000 nodes, 4 classes, average degree 10, 5 seeds.
 
-## Main results (`python run_all.py`)
+## Main results
 
 **1. At equal degree and homophily, scale-free graphs are harder, and sum aggregation breaks.**
 
@@ -40,7 +40,7 @@ GIN performs like GCN on the SBM but collapses on preferential-attachment graphs
 
 **5. Geometric graphs are a special case:** GCN is weak and *worse* on high-degree nodes, which sit in dense regions where classes overlap; SAGE handles this much better.
 
-## Real graph vs synthetic twins (`python get_cora.py && python run_real.py`)
+## Real graph vs synthetic twins
 
 The twins keep Cora's 2,708 nodes, features and 7 labels, and replace only the edges by an SBM or a homophilous preferential-attachment graph with the same average degree (≈ 3.9) and edge homophily (≈ 0.81).
 
@@ -61,17 +61,6 @@ The preferential-attachment twin reproduces Cora's degree distribution (tail exp
 - Small graphs (2,000–2,708 nodes), one real dataset, no hyperparameter search (same settings for all models).
 - Deep models without residual connections or normalisation; add those before drawing conclusions on depth.
 - Next: degree-normalised GIN variants, degree-dependent homophily in the generators, more real graphs (citation, social, biological), and connecting the observations to theory for sparse, heavy-tailed random graphs.
-
-## Run it
-
-```bash
-pip install -r requirements.txt   # CPU PyTorch is enough
-pytest -q                         # 7 tests: generators, normalisation, learning sanity, safe loading
-python run_all.py                 # synthetic benchmark (~5 min on 2 CPU cores)
-python get_cora.py && python run_real.py   # real-data comparison (~6 min)
-```
-
-The Planetoid files are Python pickles; `gnnsf/real.py` loads them with a restricted unpickler that only allows the numpy/scipy classes they contain (a test checks that arbitrary code is blocked).
 
 ## Author
 
