@@ -175,4 +175,3 @@ partition, that the matchings hit the requested size, that project-then-lift is 
 supernode mean and leaves a constant signal untouched, that the coarse graph contains exactly
 the mapped edges and no self-loops, that the identity coarsening gives zero error on every
 diagnostic, and that both error measures grow as the summary shrinks.
->>>>>>> 191005a (Graph summarisation on real and synthetic graphs: the spectral guarantee does not transfer between graphs (pooled Spearman +0.27), label purity predicts the downstream loss best, and real citation graphs keep 90% of accuracy at 15% of their nodes while synthetic benchmarks keep 40%)
