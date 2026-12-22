@@ -77,9 +77,8 @@ between graphs at all — and the cheapest diagnostic of the three predicts the 
 Coarsening (summarisation) maps the *n* nodes onto *m < n* supernodes through a matrix **P**, so
 that `A_c = PᵀAP` and the signal becomes each supernode's mean. Signal-aware summarisation is
 normally justified by a spectral bound: the coarse Laplacian should act on smooth signals like
-the original. `run_coarsen.py` asks whether that bound says anything about the thing a
-practitioner cares about — the accuracy of a GNN trained on the summary and deployed on the
-original graph.
+the original. `run_coarsen.py` tests whether that bound predicts the accuracy of a GNN trained
+on the summary and deployed on the original graph.
 
 ## Data
 
@@ -105,7 +104,7 @@ random subset and attach the rest), at four ratios and three seeds.
 
 For each summary we measure the two things theory tracks — the relative error on the first 30
 eigenvalues of the normalised Laplacian, and the project-then-lift error on smooth graph signals
-— plus label purity, and then the thing that matters: train a 2-layer GCN on the summary using
+— plus label purity. A 2-layer GCN is then trained on the summary using
 only training-node labels, lift its predictions back to the original nodes, and score on the
 original test nodes.
 
@@ -137,8 +136,7 @@ eigendecomposition and is the weakest of the three on four graphs out of five.
 matching keeps 97% of accuracy at 15% of nodes while random_edge keeps 86%. On the two synthetic
 families the three matchings are indistinguishable and only the naive baseline separates. And
 `random_node` cannot compress a sparse graph at all: asked for 15% it returns 20–38%, because
-dropped nodes with no surviving neighbour become singletons — a failure the test suite pins down
-rather than hides.
+dropped nodes with no surviving neighbour become singletons (covered by a test).
 
 | retained at 15% of nodes | random_edge | heavy_edge | algebraic | random_node |
 |---|---|---|---|---|
@@ -149,7 +147,7 @@ rather than hides.
 | preferential attachment | 0.40 | 0.37 | 0.44 | 0.46\* |
 
 \* `random_node` never reached 15%; its realised ratios are 0.20–0.38, so its column is not
-comparable with the others. It is reported because leaving it out would hide why it fails.
+comparable with the others.
 
 ## What this does not show
 
@@ -160,15 +158,18 @@ sharpest bounds use, so point 2 is a statement about a practical proxy, not a di
 particular theorem. The acceptance of the synthetic graphs is also by construction: their
 features are deliberately weak, which is what makes the graph matter.
 
-## Run it
+## Reproducing the results
 
 ```bash
-python get_cora.py cora citeseer          # Planetoid files
-python run_coarsen.py cora                # ~3 min on 2 CPU cores
+pip install -r requirements.txt
+python get_cora.py cora citeseer
+python run_coarsen.py cora
 python run_coarsen.py collect
 python figures_coarsen.py
-pytest -q                                 # 17 tests
+pytest -q
 ```
+
+`run_coarsen.py` runs one graph at a time (about 3 minutes for Cora on a CPU); `collect` merges the per-graph results and `figures_coarsen.py` draws the two figures.
 
 `tests/test_coarsen.py` checks the claims the results depend on: that every coarsening is a true
 partition, that the matchings hit the requested size, that project-then-lift is exactly the

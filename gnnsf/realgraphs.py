@@ -5,8 +5,8 @@ citeseer  Planetoid files: 3,327 papers, 3,703 bag-of-words features, 6 classes.
 polblogs  Hugging Face `manify/polblogs`: 1,222 political blogs, 2 classes, adjacency only.
 
 For the two without features, nodes are described by structure alone: degree, clustering
-coefficient, mean and max neighbour degree, and a few algebraic-distance coordinates. That is
-the honest option - inventing features would make the summarisation results meaningless.
+coefficient, mean and max neighbour degree, and a few algebraic-distance coordinates. Invented
+features would make the summarisation results meaningless.
 """
 import os
 

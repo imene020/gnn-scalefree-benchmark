@@ -168,7 +168,7 @@ def collect():
                    "purity": round(_spearman(pu, ys), 3), "n": len(xs)},
         "within_graph": {},
     }
-    # Pooling across graphs mixes very different error scales, so the honest comparison is
+    # Pooling across graphs mixes very different error scales, so the fair comparison is
     # within one graph, where all three diagnostics see the same structure.
     for g in out["graphs"]:
         sel = [r for r in rows if r["graph"] == g and r["method"] != "full"]
