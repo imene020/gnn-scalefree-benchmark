@@ -1,14 +1,3 @@
-<<<<<<< HEAD
-"""Load the Cora citation graph from the original Planetoid files
-(github.com/kimiyoung/planetoid) and build matched synthetic twins.
-
-The Planetoid files are Python pickles. Unpickling untrusted data can run
-code, so we use a restricted unpickler that only allows the numpy / scipy /
-collections classes these files actually contain.
-"""
-import io, pickle
-from pathlib import Path
-=======
 """Load Planetoid citation graphs (Cora, CiteSeer) and build matched synthetic twins.
 
 The Planetoid files are Python pickles. Unpickling untrusted data can run code, so we use a
@@ -19,7 +8,6 @@ import io
 import pickle
 from pathlib import Path
 
->>>>>>> 191005a (Graph summarisation on real and synthetic graphs: the spectral guarantee does not transfer between graphs (pooled Spearman +0.27), label purity predicts the downstream loss best, and real citation graphs keep 90% of accuracy at 15% of their nodes while synthetic benchmarks keep 40%)
 import numpy as np
 
 ALLOWED = {
@@ -47,22 +35,6 @@ def _load(path):
         return SafeUnpickler(io.BytesIO(f.read()), encoding="latin1").load()
 
 
-<<<<<<< HEAD
-def load_cora(folder):
-    folder = Path(folder)
-    x, y, tx, ty, allx, ally, graph = (_load(folder / f"ind.cora.{n}") for n in
-                                        ["x", "y", "tx", "ty", "allx", "ally", "graph"])
-    test_idx = np.loadtxt(folder / "ind.cora.test.index", dtype=int)
-    feats = np.vstack([allx.toarray(), tx.toarray()])
-    labels = np.vstack([ally, ty]).argmax(1)
-    order = np.sort(test_idx)
-    feats[test_idx] = feats[order]; labels[test_idx] = labels[order]
-    n = feats.shape[0]
-    edges = np.array([(i, j) for i, nbrs in graph.items() for j in nbrs if i != j and i < n and j < n])
-    edges = np.unique(np.sort(edges, 1), axis=0)
-    feats = feats / np.maximum(feats.sum(1, keepdims=True), 1)
-    return edges, labels, feats.astype(np.float32)
-=======
 def load_planetoid(folder, name="cora"):
     """Return (edges, labels, features) for a Planetoid citation graph.
 
@@ -99,4 +71,3 @@ def load_planetoid(folder, name="cora"):
 def load_cora(folder):
     """Backwards-compatible alias used by run_real.py."""
     return load_planetoid(folder, "cora")
->>>>>>> 191005a (Graph summarisation on real and synthetic graphs: the spectral guarantee does not transfer between graphs (pooled Spearman +0.27), label purity predicts the downstream loss best, and real citation graphs keep 90% of accuracy at 15% of their nodes while synthetic benchmarks keep 40%)
