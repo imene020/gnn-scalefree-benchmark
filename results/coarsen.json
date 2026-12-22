@@ -1,0 +1,832 @@
+{
+ "n_rows": 255,
+ "graphs": [
+  "citeseer",
+  "cora",
+  "pa_linear",
+  "polblogs",
+  "sbm"
+ ],
+ "by": {
+  "citeseer": {
+   "full": {
+    "accuracy": 0.7537,
+    "accuracy_sd": 0.0159,
+    "retained": 1.0,
+    "purity": 1.0,
+    "spectral_error": 0.0,
+    "signal_error": 0.0,
+    "realised_ratio": 1.0
+   },
+   "random_edge@0.7": {
+    "accuracy": 0.7513,
+    "accuracy_sd": 0.0089,
+    "retained": 0.9971,
+    "purity": 0.9121,
+    "spectral_error": 3.2265,
+    "signal_error": 0.2024,
+    "realised_ratio": 0.7
+   },
+   "random_edge@0.5": {
+    "accuracy": 0.734,
+    "accuracy_sd": 0.0058,
+    "retained": 0.9742,
+    "purity": 0.8657,
+    "spectral_error": 5.4951,
+    "signal_error": 0.2509,
+    "realised_ratio": 0.5
+   },
+   "random_edge@0.3": {
+    "accuracy": 0.7209,
+    "accuracy_sd": 0.0026,
+    "retained": 0.957,
+    "purity": 0.8192,
+    "spectral_error": 7.7714,
+    "signal_error": 0.2949,
+    "realised_ratio": 0.3
+   },
+   "random_edge@0.15": {
+    "accuracy": 0.6811,
+    "accuracy_sd": 0.0126,
+    "retained": 0.9038,
+    "purity": 0.7651,
+    "spectral_error": 10.8797,
+    "signal_error": 0.3666,
+    "realised_ratio": 0.15
+   },
+   "heavy_edge@0.7": {
+    "accuracy": 0.7487,
+    "accuracy_sd": 0.0106,
+    "retained": 0.9936,
+    "purity": 0.9099,
+    "spectral_error": 3.4511,
+    "signal_error": 0.2119,
+    "realised_ratio": 0.7
+   },
+   "heavy_edge@0.5": {
+    "accuracy": 0.7385,
+    "accuracy_sd": 0.006,
+    "retained": 0.9801,
+    "purity": 0.8627,
+    "spectral_error": 6.1563,
+    "signal_error": 0.2668,
+    "realised_ratio": 0.5
+   },
+   "heavy_edge@0.3": {
+    "accuracy": 0.7306,
+    "accuracy_sd": 0.0084,
+    "retained": 0.9698,
+    "purity": 0.8217,
+    "spectral_error": 7.7118,
+    "signal_error": 0.3006,
+    "realised_ratio": 0.3
+   },
+   "heavy_edge@0.15": {
+    "accuracy": 0.6968,
+    "accuracy_sd": 0.0065,
+    "retained": 0.925,
+    "purity": 0.7665,
+    "spectral_error": 9.5569,
+    "signal_error": 0.3406,
+    "realised_ratio": 0.15
+   },
+   "algebraic@0.7": {
+    "accuracy": 0.7474,
+    "accuracy_sd": 0.0033,
+    "retained": 0.9921,
+    "purity": 0.9131,
+    "spectral_error": 3.2785,
+    "signal_error": 0.2141,
+    "realised_ratio": 0.7
+   },
+   "algebraic@0.5": {
+    "accuracy": 0.7398,
+    "accuracy_sd": 0.0029,
+    "retained": 0.982,
+    "purity": 0.8698,
+    "spectral_error": 5.3393,
+    "signal_error": 0.2607,
+    "realised_ratio": 0.5
+   },
+   "algebraic@0.3": {
+    "accuracy": 0.728,
+    "accuracy_sd": 0.0095,
+    "retained": 0.9662,
+    "purity": 0.8248,
+    "spectral_error": 7.2616,
+    "signal_error": 0.2928,
+    "realised_ratio": 0.3
+   },
+   "algebraic@0.15": {
+    "accuracy": 0.7052,
+    "accuracy_sd": 0.008,
+    "retained": 0.9359,
+    "purity": 0.7733,
+    "spectral_error": 9.3146,
+    "signal_error": 0.3447,
+    "realised_ratio": 0.15
+   },
+   "random_node@0.7": {
+    "accuracy": 0.7471,
+    "accuracy_sd": 0.0066,
+    "retained": 0.9916,
+    "purity": 0.9261,
+    "spectral_error": 2.6242,
+    "signal_error": 0.2095,
+    "realised_ratio": 0.7138
+   },
+   "random_node@0.5": {
+    "accuracy": 0.7442,
+    "accuracy_sd": 0.0058,
+    "retained": 0.9878,
+    "purity": 0.8832,
+    "spectral_error": 4.2113,
+    "signal_error": 0.2466,
+    "realised_ratio": 0.5414
+   },
+   "random_node@0.3": {
+    "accuracy": 0.7332,
+    "accuracy_sd": 0.0081,
+    "retained": 0.9732,
+    "purity": 0.8536,
+    "spectral_error": 5.6801,
+    "signal_error": 0.2754,
+    "realised_ratio": 0.3992
+   },
+   "random_node@0.15": {
+    "accuracy": 0.7256,
+    "accuracy_sd": 0.0046,
+    "retained": 0.9631,
+    "purity": 0.8338,
+    "spectral_error": 6.6872,
+    "signal_error": 0.3015,
+    "realised_ratio": 0.3242
+   }
+  },
+  "cora": {
+   "full": {
+    "accuracy": 0.8587,
+    "accuracy_sd": 0.0013,
+    "retained": 1.0,
+    "purity": 1.0,
+    "spectral_error": 0.0,
+    "signal_error": 0.0,
+    "realised_ratio": 1.0
+   },
+   "random_edge@0.7": {
+    "accuracy": 0.8442,
+    "accuracy_sd": 0.0027,
+    "retained": 0.9831,
+    "purity": 0.9485,
+    "spectral_error": 1.5504,
+    "signal_error": 0.1955,
+    "realised_ratio": 0.7002
+   },
+   "random_edge@0.5": {
+    "accuracy": 0.8379,
+    "accuracy_sd": 0.0055,
+    "retained": 0.9758,
+    "purity": 0.9195,
+    "spectral_error": 2.5458,
+    "signal_error": 0.2554,
+    "realised_ratio": 0.4998
+   },
+   "random_edge@0.3": {
+    "accuracy": 0.7724,
+    "accuracy_sd": 0.0103,
+    "retained": 0.8995,
+    "purity": 0.8731,
+    "spectral_error": 3.6607,
+    "signal_error": 0.3127,
+    "realised_ratio": 0.3002
+   },
+   "random_edge@0.15": {
+    "accuracy": 0.6723,
+    "accuracy_sd": 0.0176,
+    "retained": 0.7829,
+    "purity": 0.7948,
+    "spectral_error": 4.9036,
+    "signal_error": 0.3873,
+    "realised_ratio": 0.1501
+   },
+   "heavy_edge@0.7": {
+    "accuracy": 0.8426,
+    "accuracy_sd": 0.0103,
+    "retained": 0.9813,
+    "purity": 0.9501,
+    "spectral_error": 1.8523,
+    "signal_error": 0.2167,
+    "realised_ratio": 0.7002
+   },
+   "heavy_edge@0.5": {
+    "accuracy": 0.8326,
+    "accuracy_sd": 0.0093,
+    "retained": 0.9695,
+    "purity": 0.9182,
+    "spectral_error": 2.7471,
+    "signal_error": 0.2665,
+    "realised_ratio": 0.4998
+   },
+   "heavy_edge@0.3": {
+    "accuracy": 0.7957,
+    "accuracy_sd": 0.0075,
+    "retained": 0.9266,
+    "purity": 0.8809,
+    "spectral_error": 3.6289,
+    "signal_error": 0.3093,
+    "realised_ratio": 0.3002
+   },
+   "heavy_edge@0.15": {
+    "accuracy": 0.7431,
+    "accuracy_sd": 0.0074,
+    "retained": 0.8654,
+    "purity": 0.8245,
+    "spectral_error": 4.5935,
+    "signal_error": 0.3619,
+    "realised_ratio": 0.1501
+   },
+   "algebraic@0.7": {
+    "accuracy": 0.8433,
+    "accuracy_sd": 0.0014,
+    "retained": 0.982,
+    "purity": 0.9528,
+    "spectral_error": 1.6717,
+    "signal_error": 0.2085,
+    "realised_ratio": 0.7002
+   },
+   "algebraic@0.5": {
+    "accuracy": 0.8388,
+    "accuracy_sd": 0.0047,
+    "retained": 0.9768,
+    "purity": 0.9234,
+    "spectral_error": 2.6051,
+    "signal_error": 0.2537,
+    "realised_ratio": 0.4998
+   },
+   "algebraic@0.3": {
+    "accuracy": 0.8019,
+    "accuracy_sd": 0.011,
+    "retained": 0.9339,
+    "purity": 0.8892,
+    "spectral_error": 3.3881,
+    "signal_error": 0.2934,
+    "realised_ratio": 0.3002
+   },
+   "algebraic@0.15": {
+    "accuracy": 0.7299,
+    "accuracy_sd": 0.0097,
+    "retained": 0.8501,
+    "purity": 0.8296,
+    "spectral_error": 4.3648,
+    "signal_error": 0.3491,
+    "realised_ratio": 0.1501
+   },
+   "random_node@0.7": {
+    "accuracy": 0.8466,
+    "accuracy_sd": 0.004,
+    "retained": 0.9859,
+    "purity": 0.9497,
+    "spectral_error": 1.3075,
+    "signal_error": 0.2074,
+    "realised_ratio": 0.7093
+   },
+   "random_node@0.5": {
+    "accuracy": 0.8214,
+    "accuracy_sd": 0.0082,
+    "retained": 0.9565,
+    "purity": 0.9167,
+    "spectral_error": 2.239,
+    "signal_error": 0.2562,
+    "realised_ratio": 0.5294
+   },
+   "random_node@0.3": {
+    "accuracy": 0.801,
+    "accuracy_sd": 0.0082,
+    "retained": 0.9328,
+    "purity": 0.8832,
+    "spectral_error": 2.8421,
+    "signal_error": 0.2973,
+    "realised_ratio": 0.3844
+   },
+   "random_node@0.15": {
+    "accuracy": 0.7764,
+    "accuracy_sd": 0.012,
+    "retained": 0.9042,
+    "purity": 0.864,
+    "spectral_error": 3.2067,
+    "signal_error": 0.3102,
+    "realised_ratio": 0.3034
+   }
+  },
+  "pa_linear": {
+   "full": {
+    "accuracy": 0.7081,
+    "accuracy_sd": 0.015,
+    "retained": 1.0,
+    "purity": 1.0,
+    "spectral_error": 0.0,
+    "signal_error": 0.0,
+    "realised_ratio": 1.0
+   },
+   "random_edge@0.7": {
+    "accuracy": 0.6297,
+    "accuracy_sd": 0.0274,
+    "retained": 0.889,
+    "purity": 0.8522,
+    "spectral_error": 0.1393,
+    "signal_error": 0.3269,
+    "realised_ratio": 0.7
+   },
+   "random_edge@0.5": {
+    "accuracy": 0.5836,
+    "accuracy_sd": 0.0162,
+    "retained": 0.8242,
+    "purity": 0.763,
+    "spectral_error": 0.2422,
+    "signal_error": 0.4381,
+    "realised_ratio": 0.5
+   },
+   "random_edge@0.3": {
+    "accuracy": 0.4847,
+    "accuracy_sd": 0.0191,
+    "retained": 0.6845,
+    "purity": 0.6603,
+    "spectral_error": 0.3765,
+    "signal_error": 0.5753,
+    "realised_ratio": 0.3
+   },
+   "random_edge@0.15": {
+    "accuracy": 0.2811,
+    "accuracy_sd": 0.0167,
+    "retained": 0.3977,
+    "purity": 0.5402,
+    "spectral_error": 0.5332,
+    "signal_error": 0.7182,
+    "realised_ratio": 0.15
+   },
+   "heavy_edge@0.7": {
+    "accuracy": 0.6342,
+    "accuracy_sd": 0.0126,
+    "retained": 0.8958,
+    "purity": 0.849,
+    "spectral_error": 0.1167,
+    "signal_error": 0.2795,
+    "realised_ratio": 0.7
+   },
+   "heavy_edge@0.5": {
+    "accuracy": 0.5783,
+    "accuracy_sd": 0.0059,
+    "retained": 0.817,
+    "purity": 0.7502,
+    "spectral_error": 0.2184,
+    "signal_error": 0.3898,
+    "realised_ratio": 0.5
+   },
+   "heavy_edge@0.3": {
+    "accuracy": 0.4842,
+    "accuracy_sd": 0.0218,
+    "retained": 0.6837,
+    "purity": 0.6567,
+    "spectral_error": 0.3432,
+    "signal_error": 0.5273,
+    "realised_ratio": 0.3
+   },
+   "heavy_edge@0.15": {
+    "accuracy": 0.2647,
+    "accuracy_sd": 0.0017,
+    "retained": 0.374,
+    "purity": 0.5543,
+    "spectral_error": 0.4968,
+    "signal_error": 0.7018,
+    "realised_ratio": 0.15
+   },
+   "algebraic@0.7": {
+    "accuracy": 0.6339,
+    "accuracy_sd": 0.0146,
+    "retained": 0.8952,
+    "purity": 0.8555,
+    "spectral_error": 0.1322,
+    "signal_error": 0.3119,
+    "realised_ratio": 0.7
+   },
+   "algebraic@0.5": {
+    "accuracy": 0.5778,
+    "accuracy_sd": 0.0221,
+    "retained": 0.8157,
+    "purity": 0.7585,
+    "spectral_error": 0.2319,
+    "signal_error": 0.4211,
+    "realised_ratio": 0.5
+   },
+   "algebraic@0.3": {
+    "accuracy": 0.4914,
+    "accuracy_sd": 0.0152,
+    "retained": 0.6943,
+    "purity": 0.6657,
+    "spectral_error": 0.3602,
+    "signal_error": 0.5556,
+    "realised_ratio": 0.3
+   },
+   "algebraic@0.15": {
+    "accuracy": 0.3125,
+    "accuracy_sd": 0.0539,
+    "retained": 0.44,
+    "purity": 0.5497,
+    "spectral_error": 0.5099,
+    "signal_error": 0.703,
+    "realised_ratio": 0.15
+   },
+   "random_node@0.7": {
+    "accuracy": 0.5903,
+    "accuracy_sd": 0.029,
+    "retained": 0.8337,
+    "purity": 0.8467,
+    "spectral_error": 0.1982,
+    "signal_error": 0.4494,
+    "realised_ratio": 0.7002
+   },
+   "random_node@0.5": {
+    "accuracy": 0.5031,
+    "accuracy_sd": 0.025,
+    "retained": 0.7108,
+    "purity": 0.7287,
+    "spectral_error": 0.365,
+    "signal_error": 0.5946,
+    "realised_ratio": 0.5023
+   },
+   "random_node@0.3": {
+    "accuracy": 0.3844,
+    "accuracy_sd": 0.0239,
+    "retained": 0.5426,
+    "purity": 0.5887,
+    "spectral_error": 0.5568,
+    "signal_error": 0.7112,
+    "realised_ratio": 0.3147
+   },
+   "random_node@0.15": {
+    "accuracy": 0.3292,
+    "accuracy_sd": 0.0171,
+    "retained": 0.4646,
+    "purity": 0.4847,
+    "spectral_error": 0.7002,
+    "signal_error": 0.7921,
+    "realised_ratio": 0.1995
+   }
+  },
+  "polblogs": {
+   "full": {
+    "accuracy": 0.9487,
+    "accuracy_sd": 0.0017,
+    "retained": 1.0,
+    "purity": 1.0,
+    "spectral_error": 0.0,
+    "signal_error": 0.0,
+    "realised_ratio": 1.0
+   },
+   "random_edge@0.7": {
+    "accuracy": 0.9369,
+    "accuracy_sd": 0.0068,
+    "retained": 0.9876,
+    "purity": 0.9711,
+    "spectral_error": 0.1416,
+    "signal_error": 0.235,
+    "realised_ratio": 0.6997
+   },
+   "random_edge@0.5": {
+    "accuracy": 0.9278,
+    "accuracy_sd": 0.0096,
+    "retained": 0.978,
+    "purity": 0.9577,
+    "spectral_error": 0.2571,
+    "signal_error": 0.3059,
+    "realised_ratio": 0.5
+   },
+   "random_edge@0.3": {
+    "accuracy": 0.9092,
+    "accuracy_sd": 0.0034,
+    "retained": 0.9584,
+    "purity": 0.9351,
+    "spectral_error": 0.4252,
+    "signal_error": 0.4734,
+    "realised_ratio": 0.3003
+   },
+   "random_edge@0.15": {
+    "accuracy": 0.8129,
+    "accuracy_sd": 0.028,
+    "retained": 0.8568,
+    "purity": 0.8751,
+    "spectral_error": 0.7563,
+    "signal_error": 0.7325,
+    "realised_ratio": 0.1498
+   },
+   "heavy_edge@0.7": {
+    "accuracy": 0.941,
+    "accuracy_sd": 0.0053,
+    "retained": 0.9919,
+    "purity": 0.9741,
+    "spectral_error": 0.1574,
+    "signal_error": 0.2523,
+    "realised_ratio": 0.6997
+   },
+   "heavy_edge@0.5": {
+    "accuracy": 0.9278,
+    "accuracy_sd": 0.0029,
+    "retained": 0.978,
+    "purity": 0.9572,
+    "spectral_error": 0.3062,
+    "signal_error": 0.4279,
+    "realised_ratio": 0.5
+   },
+   "heavy_edge@0.3": {
+    "accuracy": 0.921,
+    "accuracy_sd": 0.0044,
+    "retained": 0.9708,
+    "purity": 0.9433,
+    "spectral_error": 0.505,
+    "signal_error": 0.5608,
+    "realised_ratio": 0.3003
+   },
+   "heavy_edge@0.15": {
+    "accuracy": 0.9042,
+    "accuracy_sd": 0.0093,
+    "retained": 0.9531,
+    "purity": 0.9133,
+    "spectral_error": 0.8753,
+    "signal_error": 0.7736,
+    "realised_ratio": 0.1498
+   },
+   "algebraic@0.7": {
+    "accuracy": 0.9469,
+    "accuracy_sd": 0.0051,
+    "retained": 0.9981,
+    "purity": 0.9828,
+    "spectral_error": 0.1281,
+    "signal_error": 0.2381,
+    "realised_ratio": 0.6997
+   },
+   "algebraic@0.5": {
+    "accuracy": 0.9469,
+    "accuracy_sd": 0.004,
+    "retained": 0.9981,
+    "purity": 0.9744,
+    "spectral_error": 0.2218,
+    "signal_error": 0.3171,
+    "realised_ratio": 0.5
+   },
+   "algebraic@0.3": {
+    "accuracy": 0.9419,
+    "accuracy_sd": 0.0017,
+    "retained": 0.9928,
+    "purity": 0.9613,
+    "spectral_error": 0.3685,
+    "signal_error": 0.426,
+    "realised_ratio": 0.3003
+   },
+   "algebraic@0.15": {
+    "accuracy": 0.9205,
+    "accuracy_sd": 0.0238,
+    "retained": 0.9703,
+    "purity": 0.9514,
+    "spectral_error": 0.5683,
+    "signal_error": 0.5776,
+    "realised_ratio": 0.1498
+   },
+   "random_node@0.7": {
+    "accuracy": 0.8906,
+    "accuracy_sd": 0.0061,
+    "retained": 0.9387,
+    "purity": 0.9414,
+    "spectral_error": 0.1971,
+    "signal_error": 0.3129,
+    "realised_ratio": 0.7043
+   },
+   "random_node@0.5": {
+    "accuracy": 0.8451,
+    "accuracy_sd": 0.0246,
+    "retained": 0.8908,
+    "purity": 0.9029,
+    "spectral_error": 0.3362,
+    "signal_error": 0.4705,
+    "realised_ratio": 0.5199
+   },
+   "random_node@0.3": {
+    "accuracy": 0.7866,
+    "accuracy_sd": 0.0611,
+    "retained": 0.829,
+    "purity": 0.8522,
+    "spectral_error": 0.4467,
+    "signal_error": 0.5594,
+    "realised_ratio": 0.3451
+   },
+   "random_node@0.15": {
+    "accuracy": 0.7389,
+    "accuracy_sd": 0.0228,
+    "retained": 0.7789,
+    "purity": 0.7897,
+    "spectral_error": 0.6107,
+    "signal_error": 0.6463,
+    "realised_ratio": 0.2283
+   }
+  },
+  "sbm": {
+   "full": {
+    "accuracy": 0.7489,
+    "accuracy_sd": 0.0067,
+    "retained": 1.0,
+    "purity": 1.0,
+    "spectral_error": 0.0,
+    "signal_error": 0.0,
+    "realised_ratio": 1.0
+   },
+   "random_edge@0.7": {
+    "accuracy": 0.6578,
+    "accuracy_sd": 0.0085,
+    "retained": 0.8784,
+    "purity": 0.8563,
+    "spectral_error": 0.1406,
+    "signal_error": 0.3034,
+    "realised_ratio": 0.7
+   },
+   "random_edge@0.5": {
+    "accuracy": 0.5917,
+    "accuracy_sd": 0.0106,
+    "retained": 0.79,
+    "purity": 0.7563,
+    "spectral_error": 0.2497,
+    "signal_error": 0.4123,
+    "realised_ratio": 0.5
+   },
+   "random_edge@0.3": {
+    "accuracy": 0.4842,
+    "accuracy_sd": 0.0024,
+    "retained": 0.6466,
+    "purity": 0.6687,
+    "spectral_error": 0.4067,
+    "signal_error": 0.5411,
+    "realised_ratio": 0.3
+   },
+   "random_edge@0.15": {
+    "accuracy": 0.2978,
+    "accuracy_sd": 0.0386,
+    "retained": 0.3981,
+    "purity": 0.5562,
+    "spectral_error": 0.6013,
+    "signal_error": 0.7171,
+    "realised_ratio": 0.15
+   },
+   "heavy_edge@0.7": {
+    "accuracy": 0.6608,
+    "accuracy_sd": 0.011,
+    "retained": 0.8826,
+    "purity": 0.8467,
+    "spectral_error": 0.1297,
+    "signal_error": 0.2824,
+    "realised_ratio": 0.7
+   },
+   "heavy_edge@0.5": {
+    "accuracy": 0.5917,
+    "accuracy_sd": 0.0059,
+    "retained": 0.7901,
+    "purity": 0.7505,
+    "spectral_error": 0.241,
+    "signal_error": 0.3902,
+    "realised_ratio": 0.5
+   },
+   "heavy_edge@0.3": {
+    "accuracy": 0.45,
+    "accuracy_sd": 0.0826,
+    "retained": 0.6019,
+    "purity": 0.6635,
+    "spectral_error": 0.4036,
+    "signal_error": 0.5479,
+    "realised_ratio": 0.3
+   },
+   "heavy_edge@0.15": {
+    "accuracy": 0.2922,
+    "accuracy_sd": 0.0352,
+    "retained": 0.3901,
+    "purity": 0.5512,
+    "spectral_error": 0.5993,
+    "signal_error": 0.722,
+    "realised_ratio": 0.15
+   },
+   "algebraic@0.7": {
+    "accuracy": 0.6339,
+    "accuracy_sd": 0.008,
+    "retained": 0.8464,
+    "purity": 0.851,
+    "spectral_error": 0.1374,
+    "signal_error": 0.2979,
+    "realised_ratio": 0.7
+   },
+   "algebraic@0.5": {
+    "accuracy": 0.5922,
+    "accuracy_sd": 0.0098,
+    "retained": 0.791,
+    "purity": 0.7555,
+    "spectral_error": 0.2417,
+    "signal_error": 0.4069,
+    "realised_ratio": 0.5
+   },
+   "algebraic@0.3": {
+    "accuracy": 0.4842,
+    "accuracy_sd": 0.0065,
+    "retained": 0.6466,
+    "purity": 0.664,
+    "spectral_error": 0.3899,
+    "signal_error": 0.5436,
+    "realised_ratio": 0.3
+   },
+   "algebraic@0.15": {
+    "accuracy": 0.2822,
+    "accuracy_sd": 0.0272,
+    "retained": 0.3767,
+    "purity": 0.5503,
+    "spectral_error": 0.5639,
+    "signal_error": 0.684,
+    "realised_ratio": 0.15
+   },
+   "random_node@0.7": {
+    "accuracy": 0.6175,
+    "accuracy_sd": 0.0096,
+    "retained": 0.8246,
+    "purity": 0.8537,
+    "spectral_error": 0.1609,
+    "signal_error": 0.3572,
+    "realised_ratio": 0.7012
+   },
+   "random_node@0.5": {
+    "accuracy": 0.5494,
+    "accuracy_sd": 0.0223,
+    "retained": 0.7339,
+    "purity": 0.7563,
+    "spectral_error": 0.3027,
+    "signal_error": 0.4905,
+    "realised_ratio": 0.503
+   },
+   "random_node@0.3": {
+    "accuracy": 0.425,
+    "accuracy_sd": 0.025,
+    "retained": 0.5678,
+    "purity": 0.648,
+    "spectral_error": 0.4634,
+    "signal_error": 0.6115,
+    "realised_ratio": 0.3128
+   },
+   "random_node@0.15": {
+    "accuracy": 0.3261,
+    "accuracy_sd": 0.0555,
+    "retained": 0.4352,
+    "purity": 0.5645,
+    "spectral_error": 0.6044,
+    "signal_error": 0.7024,
+    "realised_ratio": 0.1923
+   }
+  }
+ },
+ "predicts_downstream": {
+  "pooled": {
+   "spectral": 0.268,
+   "signal": -0.785,
+   "purity": 0.87,
+   "n": 240
+  },
+  "within_graph": {
+   "citeseer": {
+    "spectral": -0.756,
+    "signal": -0.758,
+    "purity": 0.738,
+    "n": 48
+   },
+   "cora": {
+    "spectral": -0.909,
+    "signal": -0.939,
+    "purity": 0.946,
+    "n": 48
+   },
+   "pa_linear": {
+    "spectral": -0.911,
+    "signal": -0.918,
+    "purity": 0.942,
+    "n": 48
+   },
+   "polblogs": {
+    "spectral": -0.61,
+    "signal": -0.665,
+    "purity": 0.935,
+    "n": 48
+   },
+   "sbm": {
+    "spectral": -0.955,
+    "signal": -0.95,
+    "purity": 0.936,
+    "n": 48
+   }
+  },
+  "mean_within_graph": {
+   "spectral": -0.828,
+   "signal": -0.846,
+   "purity": 0.899
+  }
+ }
+}

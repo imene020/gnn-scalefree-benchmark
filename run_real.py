@@ -18,8 +18,7 @@ from gnnsf.models import train_eval
 warnings.filterwarnings("ignore")
 torch.set_num_threads(2)
 OUT = Path("results")
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
-data = args[0] if args else "data/cora"
+data = sys.argv[1] if len(sys.argv) > 1 else "data/cora"
 quick = "--quick" in sys.argv
 
 e_real, y, x = load_cora(data)
